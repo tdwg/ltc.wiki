@@ -17,9 +17,8 @@ At each major standard archive milestone the wiki is also archived and its versi
 
 
 
-* Current Live Version - 1.0
-* Current Draft Version (This document) - 1.1
-
+* Current Live Version - 1.1
+* Current Draft Version - 1.2
 
 ## Standard
 
