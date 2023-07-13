@@ -2,8 +2,8 @@
 
 ## About the Wiki 
 
-#### Current Version: 1.1
-This wiki is intended to support the [normative definitions](https://github.com/tdwg/rs.tdwg.org/blob/latimer/process/page_build_scripts/index.md) by providing further information on the terms and concepts represented in the Latimer Core (LtC) standard, and guidance on how the standard may be used in practice. The wiki content does not form part of the LtC standard itself (it is non-normative)  and may be modified, improved and extended over time.
+#### Current Version: 0.3
+This wiki is intended to support the [normative definitions](https://github.com/tdwg/rs.tdwg.org/blob/latimer/process/page_build_scripts/index.md) by providing further information on the terms and concepts represented in the Latimer Core (LtC) standard, and guidance on how the standard may be used in practice. The wiki content does not form part of the LtC standard itself (it is non-normative) and may be modified, improved and extended over time.
 
 
 # Versions
