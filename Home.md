@@ -28,9 +28,9 @@ At each major standard archive milestone the wiki is also archived and its versi
 
 <table>
   <tr>
-   <td><strong>Version number</strong>
+   <td><strong>Label</strong>
    </td>
-   <td><strong>Archive Date</strong>
+   <td><strong>Version</strong>
    </td>
    <td><strong>Review Purpose</strong>
    </td>
