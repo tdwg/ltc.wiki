@@ -40,7 +40,7 @@ At each major standard archive milestone the wiki is also archived and its versi
    </td>
   </tr>
   <tr>
-   <td>1.x
+   <td>1.0
    </td>
    <td>TBD
    </td>
@@ -52,7 +52,7 @@ At each major standard archive milestone the wiki is also archived and its versi
    </td>
   </tr>
   <tr>
-   <td>1.x
+   <td>0.4
    </td>
    <td>TBD
    </td>
