@@ -64,7 +64,7 @@ At each major standard archive milestone the wiki is also archived and its versi
    </td>
   </tr>
   <tr>
-   <td>1.1
+   <td>0.3
    </td>
    <td>2023-xx-xx
    </td>
@@ -76,7 +76,7 @@ At each major standard archive milestone the wiki is also archived and its versi
    </td>
   </tr>
   <tr>
-   <td>1.0
+   <td>0.2
    </td>
    <td>2022-06-10
    </td>
@@ -103,7 +103,7 @@ At each major standard archive milestone the wiki is also archived and its versi
 
 
 
-### Version 1 rationale
+### Rationale
 
 The classes and properties in the first version of the LtC standard were primarily intended to allow for the description of natural history collections, as such they reflect the categories of specimens, objects and items most usually associated with them. This should however, not in any way preclude future developments by other expert groups to include different types of collections.
 
