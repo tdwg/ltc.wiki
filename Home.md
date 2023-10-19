@@ -44,10 +44,10 @@ This wiki is intended to support the [normative definitions](https://github.com/
    <td>TBD
    </td>
    <td>Public Review
-   </td>
+   </td>Matt Woodburn, Jutta Buschbom, Sarah Vincent, Kate Webbink, Maarten Trekels, Janeen Jones, Sharon Grant, Ben Norton 
    <td>
    </td>
-   <td>Matt Woodburn, Jutta Buschbom, Sarah Vincent, Kate Webbink, Maarten Trekels, Janeen Jones, Sharon Grant, Ben Norton 
+   <td>In=Progress 
    </td>
   </tr>
   <tr>
@@ -59,7 +59,7 @@ This wiki is intended to support the [normative definitions](https://github.com/
    </td>
    <td>Matt Woodburn, Jutta Buschbom, Sarah Vincent, Kate Webbink, Maarten Trekels, Janeen Jones, Sharon Grant, Ben Norton, Ian Engelbrecht, Robert Sanderson
    </td>
-   <td>In progress
+   <td>Complete
    </td>
   </tr>
   <tr>
