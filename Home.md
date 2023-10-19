@@ -47,7 +47,7 @@ This wiki is intended to support the [normative definitions](https://github.com/
    </td>Matt Woodburn, Jutta Buschbom, Sarah Vincent, Kate Webbink, Maarten Trekels, Janeen Jones, Sharon Grant, Ben Norton 
    <td>
    </td>
-   <td>In=Progress 
+   <td>In-Progress 
    </td>
   </tr>
   <tr>
