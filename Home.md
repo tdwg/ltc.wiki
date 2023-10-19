@@ -53,7 +53,7 @@ This wiki is intended to support the [normative definitions](https://github.com/
   <tr>
    <td>0.3
    </td>
-   <td>2023-xx-xx
+   <td>2023-19-10
    </td>
    <td>Expert Review
    </td>
