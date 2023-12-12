@@ -41,7 +41,7 @@ This wiki is intended to support the [normative definitions](https://github.com/
   <tr>
    <td>0.4
    </td>
-   <td>TBD
+   <td>2023-12-11
    </td>
    <td>Public Review
    </td>Matt Woodburn, Jutta Buschbom, Sarah Vincent, Kate Webbink, Maarten Trekels, Janeen Jones, Sharon Grant, Ben Norton 
