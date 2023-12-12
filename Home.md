@@ -71,7 +71,7 @@ This wiki is intended to support the [normative definitions](https://github.com/
    </td>
    <td>Matt Woodburn, Jutta Buschbom, Sarah Vincent, Kate Webbink, Maarten Trekels, Janeen Jones, Sharon Grant
    </td>
-   <td><a href="https://github.com/tdwg/cd/blob/master/Ltc_wiki_v1.pdf">Archived</a>
+   <td><a href="https://github.com/tdwg/ltc/blob/main/Ltc_wiki_v1.pdf">Archived</a>
    </td>
   </tr>
   <tr>
