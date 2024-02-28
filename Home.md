@@ -2,7 +2,7 @@
 
 ## About the Wiki 
 
-#### Current Version: 0.4
+#### Current Version: 1.0
 This wiki is intended to support the [normative definitions](https://tdwg.github.io/ltc/terms/index.html) by providing further information on the terms and concepts represented in the Latimer Core (LtC) standard, and guidance on how the standard may be used in practice. The wiki content does not form part of the LtC standard itself (it is non-normative) and may be modified, improved and extended over time.
 
 
