@@ -27,64 +27,39 @@ This wiki is intended to support the [normative definitions](https://tdwg.github
    </td>
   </tr>
   <tr>
-   <td>1.0
-   </td>
-   <td>TBD
-   </td>
-   <td>Ratification
-   </td>
-   <td>
-   </td>
-   <td>Pending
-   </td>
+   <td>1.0</td>
+   <td>2024-28-02</td>
+   <td>Ratification</td>
+   <td>Matt Woodburn, Jutta Buschbom, Sarah Vincent, Kate Webbink, Maarten Trekels, Janeen Jones, Sharon Grant, Ben Norton</td>
+   <td>Complete</td>
   </tr>
   <tr>
-   <td>0.4
-   </td>
-   <td>2023-11-12
-   </td>
-   <td>Public Review
-   </td>Matt Woodburn, Jutta Buschbom, Sarah Vincent, Kate Webbink, Maarten Trekels, Janeen Jones, Sharon Grant, Ben Norton 
-   <td>
-   </td>
-   <td>In-Progress 
-   </td>
+   <td>0.4</td>
+   <td>2023-11-12</td>
+   <td>Public Review</td>
+   <td>Matt Woodburn, Jutta Buschbom, Sarah Vincent, Kate Webbink, Maarten Trekels, Janeen Jones, Sharon Grant, Ben Norton</td>
+   <td>Complete</td>
   </tr>
   <tr>
-   <td>0.3
-   </td>
-   <td>2023-19-10
-   </td>
-   <td>Expert Review
-   </td>
-   <td>Matt Woodburn, Jutta Buschbom, Sarah Vincent, Kate Webbink, Maarten Trekels, Janeen Jones, Sharon Grant, Ben Norton, Ian Engelbrecht, Robert Sanderson
-   </td>
-   <td>Complete
-   </td>
+   <td>0.3</td>
+   <td>2023-19-10</td>
+   <td>Expert Review</td>
+   <td>Matt Woodburn, Jutta Buschbom, Sarah Vincent, Kate Webbink, Maarten Trekels, Janeen Jones, Sharon Grant, Ben Norton, Ian Engelbrecht, Robert Sanderson</td>
+   <td>Complete</td>
   </tr>
   <tr>
-   <td>0.2
-   </td>
-   <td>2022-06-10
-   </td>
-   <td>Working Group Proposal
-   </td>
-   <td>Matt Woodburn, Jutta Buschbom, Sarah Vincent, Kate Webbink, Maarten Trekels, Janeen Jones, Sharon Grant
-   </td>
-   <td><a href="https://github.com/tdwg/ltc/blob/main/Ltc_wiki_v1.pdf">Archived</a>
-   </td>
+   <td>0.2</td>
+   <td>2022-06-10</td>
+   <td>Working Group Proposal</td>
+   <td>Matt Woodburn, Jutta Buschbom, Sarah Vincent, Kate Webbink, Maarten Trekels, Janeen Jones, Sharon Grant</td>
+   <td><a href="https://github.com/tdwg/ltc/blob/main/Ltc_wiki_v1.pdf">Archived</a></td>
   </tr>
   <tr>
-   <td>0.1
-   </td>
-   <td>2022-02-10
-   </td>
-   <td>Original Draft
-   </td>
-   <td>Matt Woodburn, Jutta Buschbom, Sarah Vincent, Kate Webbink, Maarten Trekels, Janeen Jones, Sharon Grant, David Bloom, Gabi Droege
-   </td>
-   <td>Complete
-   </td>
+   <td>0.1</td>
+   <td>2022-02-10</td>
+   <td>Original Draft</td>
+   <td>Matt Woodburn, Jutta Buschbom, Sarah Vincent, Kate Webbink, Maarten Trekels, Janeen Jones, Sharon Grant, David Bloom, Gabi Droege</td>
+   <td>Complete</td>
   </tr>
 </table>
 
