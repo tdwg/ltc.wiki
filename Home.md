@@ -63,8 +63,10 @@ This wiki is intended to support the [normative definitions](https://tdwg.github
 </table>
 
 ### Meeting Notes
-4 April 2024: Pre-ratification Weekly Notes
+4 April 2024 Pre-ratification Weekly Notes
 - [CD_LtC_Notes2021_24_ARCHIVED.pdf](https://github.com/tdwg/ltc/files/14948515/CD_LtC_Notes2021_24_ARCHIVED.pdf)
+18th November 2021 Collection Descriptions Interest Group - Working session @ TDWG2021
+- [NOTES_ ITG08_ CollectionDescriptionsInterestGroup_working_session_notes.pdf](https://github.com/tdwg/ltc/files/14948673/NOTES_.ITG08_.CollectionDescriptionsInterestGroup_working_session_notes.pdf)
 
 ### Rationale
 
