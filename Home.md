@@ -12,7 +12,6 @@ This wiki is intended to support the [normative definitions](https://tdwg.github
 
 ### Version History
 
-
 <table>
   <tr>
    <td><strong>Label</strong>
@@ -63,7 +62,9 @@ This wiki is intended to support the [normative definitions](https://tdwg.github
   </tr>
 </table>
 
-
+### Meeting Notes
+4 April 2024: Pre-ratification Weekly Notes
+- [CD_LtC_Notes2021_24_ARCHIVED.pdf](https://github.com/tdwg/ltc/files/14948515/CD_LtC_Notes2021_24_ARCHIVED.pdf)
 
 ### Rationale
 
