@@ -63,7 +63,7 @@ The classes and properties in the first version of the LtC standard were primari
   </tr>
 </table>
 
-## Meeting Notes
+# Archived Meeting Notes
 
 | Date Archived | Title | file |
 | --- | --- | --- |
