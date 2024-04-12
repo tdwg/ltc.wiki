@@ -5,6 +5,7 @@
 #### Current Version: 1.0
 This wiki is intended to support the [normative definitions](https://tdwg.github.io/ltc/terms/index.html) by providing further information on the terms and concepts represented in the Latimer Core (LtC) standard, and guidance on how the standard may be used in practice. The wiki content does not form part of the LtC standard itself (it is non-normative) and may be modified, improved and extended over time.
 
+The classes and properties in the first version of the LtC standard were primarily intended to allow for the description of natural history collections, as such they reflect the categories of specimens, objects and items most usually associated with them. This should however, not in any way preclude future developments by other expert groups to include different types of collections.
 
 # Versions
 
@@ -62,7 +63,7 @@ This wiki is intended to support the [normative definitions](https://tdwg.github
   </tr>
 </table>
 
-### Meeting Notes
+## Meeting Notes
 
 | Date Archived | Title | file |
 | --- | --- | --- |
@@ -70,7 +71,4 @@ This wiki is intended to support the [normative definitions](https://tdwg.github
 | 4 April 2024 | Pre-ratification Task Group Weekly Notes | [pdf](https://github.com/tdwg/ltc/files/14948515/CD_LtC_Notes2021_24_ARCHIVED.pdf) |
 | 18th November 2021 | CD Interest Group - Working session @ TDWG2021 Notes | [pdf](https://github.com/tdwg/ltc/files/14948673/NOTES_.ITG08_.CollectionDescriptionsInterestGroup_working_session_notes.pdf) |
 
-### Rationale
-
-The classes and properties in the first version of the LtC standard were primarily intended to allow for the description of natural history collections, as such they reflect the categories of specimens, objects and items most usually associated with them. This should however, not in any way preclude future developments by other expert groups to include different types of collections.
 
