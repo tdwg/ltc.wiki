@@ -28,7 +28,7 @@ The classes and properties in the first version of the LtC standard were primari
   </tr>
   <tr>
    <td>1.0</td>
-   <td>2024-28-02</td>
+   <td>2024-02-28</td>
    <td>Ratification</td>
    <td>Matt Woodburn, Jutta Buschbom, Sarah Vincent, Kate Webbink, Maarten Trekels, Janeen Jones, Sharon Grant, Ben Norton</td>
    <td>Complete</td>
@@ -42,7 +42,7 @@ The classes and properties in the first version of the LtC standard were primari
   </tr>
   <tr>
    <td>0.3</td>
-   <td>2023-19-10</td>
+   <td>2023-10-19</td>
    <td>Expert Review</td>
    <td>Matt Woodburn, Jutta Buschbom, Sarah Vincent, Kate Webbink, Maarten Trekels, Janeen Jones, Sharon Grant, Ben Norton, Ian Engelbrecht, Robert Sanderson</td>
    <td>Complete</td>
